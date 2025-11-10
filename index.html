@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover the Philippines</title>
+  <style>
+    
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/El_Nido_Palawan_Big_Lagoon.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url(sigego.jpg);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #333;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .content {
+      padding: 30px;
+    }
+
+    .content h2 {
+      color: #007bff;
+      margin-top: 0;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      text-align: center;
+      padding: 20px;
+      color: #ccc;
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* --- CHANGEABLE BACKGROUND CLASSES --- */
+    .palawan-bg {
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/El_Nido_Palawan_Big_Lagoon.jpg');
+    }
+
+    .bohol-bg {
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d3/Chocolate_Hills_overview.JPG');
+    }
+
+    .vigan-bg {
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/9c/Calle_Crisologo_Vigan_City_Ilocos_Sur.jpg');
+    }
+
+    .boracay-bg {
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/3e/Boracay_White_Beach.png');
+    }
+
+    /* To change the background, replace "body" with one of these classes:
+       Example: <body class="bohol-bg"> */
+  </style>
+</head>
+<body class="palawan-bg">
+  <header>
+    <h1>Discover the Philippines 🇵🇭</h1>
+    <p>Islands • Culture • Cuisine</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Islands</a>
+    <a href="#">Culture</a>
+    <a href="#">Cuisine</a>
+  </nav>
+
+  <section>
+    <div class="content">
+      <h2>Welcome to Paradise</h2>
+      <p>
+        The Philippines, an archipelago of over 7,000 islands, is known for its breathtaking beaches, rich culture, and warm, welcoming people.
+        From the lagoons of Palawan to the rice terraces of Banaue, every corner of this nation tells a story of beauty and resilience.
+      </p>
+    
+
+    <div class="content">
+      <h2>Culture and Traditions</h2>
+      <p>
+        Filipino culture is a fusion of indigenous, Asian, and Western influences — reflected in its festivals, music, and art.
+        Family is at the heart of Filipino life, and respect for elders remains one of its strongest traditions.
+      </p>
+    
+
+    <div class="content">
+      <h2>Flavors of the Islands</h2>
+      <p>
+        Filipino cuisine brings together sweet, salty, and tangy flavors in perfect harmony.
+        From <em>adobo</em> and <em>lechon</em> to <em>halo-halo</em>, every dish is a celebration of life, family, and togetherness.
+      </p>
+      
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Discover the Philippines | Designed by Julius P. Francisco</p>
+  </footer>
+</body>
+</html>
